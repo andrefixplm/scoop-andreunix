@@ -1,0 +1,20 @@
+{
+    "version": "0.4.0",
+    "description": "Local second brain for Windows: Markdown and PDF notes, graph, semantic search and MCP with permissions",
+    "homepage": "https://blog.andreunix.tech/projects/bestmind/",
+    "license": "Unknown",
+    "architecture": {
+        "64bit": {
+            "url": "https://blog.andreunix.tech/downloads/BestMind-Portable-0.4.0.zip",
+            "hash": "395032751489545045e1a12466018f899ffd6a4f6e128121b2aa34384d26326a"
+        }
+    },
+    "bin": "bestmind.exe",
+    "shortcuts": [
+        [
+            "bestmind.exe",
+            "BestMind"
+        ]
+    ],
+    "persist": "data"
+}

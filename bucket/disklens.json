@@ -1,0 +1,29 @@
+{
+    "version": "1.0.0",
+    "description": "Fast native disk analyzer for Windows with treemap, volume gauges and exact NTFS cluster sizing",
+    "homepage": "https://github.com/andrefixplm/DiskLens",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/andrefixplm/DiskLens/releases/download/v1.0.0/DiskLens-Portable-1.0.0-win64.zip",
+            "hash": "a88b4bed15ced531695c671c7ba719f0309c338a327630ebaa07cd87070434d1"
+        }
+    },
+    "bin": "disklens.exe",
+    "shortcuts": [
+        [
+            "disklens.exe",
+            "DiskLens"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/andrefixplm/DiskLens"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/andrefixplm/DiskLens/releases/download/v$version/DiskLens-Portable-$version-win64.zip"
+            }
+        }
+    }
+}

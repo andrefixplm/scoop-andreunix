@@ -1,0 +1,34 @@
+{
+    "version": "1.0.0",
+    "description": "Safe Robocopy orchestrator for Windows with /MIR preview, risk level, reusable jobs and audit logs",
+    "homepage": "https://github.com/andrefixplm/RoboFlow",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/andrefixplm/RoboFlow/releases/download/v1.0.0/RoboFlow-Portable-1.0.0-win64.zip",
+            "hash": "fc947ead71c7500aa83ecf2a0f40316d191d8bfe4be7e99254db4658a1a02c6d"
+        }
+    },
+    "bin": "RoboFlow.exe",
+    "shortcuts": [
+        [
+            "RoboFlow.exe",
+            "RoboFlow"
+        ]
+    ],
+    "persist": [
+        "jobs",
+        "logs",
+        "db"
+    ],
+    "checkver": {
+        "github": "https://github.com/andrefixplm/RoboFlow"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/andrefixplm/RoboFlow/releases/download/v$version/RoboFlow-Portable-$version-win64.zip"
+            }
+        }
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "version": "0.1.0",
+    "description": "3D five-axis laser cutting simulator for Windows with NC generation and read-back verification",
+    "homepage": "https://blog.andreunix.tech/projects/lasercamnc/",
+    "license": "Unknown",
+    "architecture": {
+        "64bit": {
+            "url": "https://blog.andreunix.tech/downloads/LaserCAMNC.exe",
+            "hash": "b1a06000880415d204fb18625b912e80937cf925853e17a063aa327ead976d17"
+        }
+    },
+    "bin": "LaserCAMNC.exe",
+    "shortcuts": [
+        [
+            "LaserCAMNC.exe",
+            "LaserCAMNC"
+        ]
+    ]
+}
