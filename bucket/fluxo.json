@@ -1,0 +1,35 @@
+{
+    "version": "1.0.0",
+    "description": "Free personal finance desktop app for Windows: income, spending, categories, monthly budgets, CSV/OFX import and optional MCP (interface in Brazilian Portuguese)",
+    "homepage": "https://blog.andreunix.tech/projects/fluxo/",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://blog.andreunix.tech/downloads/Fluxo-1.0.0-Windows-x64.zip",
+            "hash": "fac034e5593ada9f22a7e507f98bda0b5440a9d101059f70572f563c55f57d09"
+        }
+    },
+    "extract_dir": "Fluxo-1.0.0-Windows-x64",
+    "bin": [
+        "fluxo.exe",
+        "fluxo_mcp.exe"
+    ],
+    "shortcuts": [
+        [
+            "fluxo.exe",
+            "Fluxo"
+        ]
+    ],
+    "checkver": {
+        "regex": "Fluxo v([\\d.]+)",
+        "url": "https://blog.andreunix.tech/projects/fluxo/"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://blog.andreunix.tech/downloads/Fluxo-$version-Windows-x64.zip"
+            }
+        },
+        "extract_dir": "Fluxo-$version-Windows-x64"
+    }
+}
