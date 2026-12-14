@@ -19,6 +19,7 @@ scoop install andreunix/disklens
 | `cliadminv3` | Windows administration toolkit: desktop panel, terminal UI and MCP server with human approval |
 | `bestmind` | Local second brain: Markdown/PDF notes, graph, semantic search and MCP with permissions |
 | `fluxo` | Personal finance desktop app: income, spending, categories, monthly budgets, CSV/OFX import and optional MCP (interface in Brazilian Portuguese) |
+| `mdconv` | Markdown converter: Markdown to PDF, DOCX and HTML, fully local (interface in Brazilian Portuguese) |
 
 Downloads come from the official project pages and GitHub releases; every manifest pins a SHA-256 hash.
 
