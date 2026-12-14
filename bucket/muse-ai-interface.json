@@ -1,0 +1,33 @@
+{
+    "version": "0.2.2",
+    "description": "Free native Windows app to follow your muse.ai conversation, tasks, approvals and usage, with the NEXO mascot and BESTMIND Mini local notes globe. Independent community project, not affiliated with Meta. Interface in Brazilian Portuguese.",
+    "homepage": "https://blog.andreunix.tech/projects/muse-ai-interface/",
+    "license": "Unknown",
+    "architecture": {
+        "64bit": {
+            "url": "https://blog.andreunix.tech/downloads/MUSE-AI-Interface-0.2.2-Portable.zip",
+            "hash": "704272aca190adedd0b6f6862b509059b728ac6234304035f4eae8dea3f9a69f",
+            "extract_dir": "MUSE-AI-Interface-0.2.2-Portable"
+        }
+    },
+    "bin": "muse_nexus.exe",
+    "shortcuts": [
+        [
+            "muse_nexus.exe",
+            "MUSE AI Interface by Andreunix"
+        ]
+    ],
+    "persist": "data",
+    "checkver": {
+        "url": "https://blog.andreunix.tech/projects/muse-ai-interface/",
+        "regex": "MUSE AI Interface v([\\d.]+)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://blog.andreunix.tech/downloads/MUSE-AI-Interface-$version-Portable.zip",
+                "extract_dir": "MUSE-AI-Interface-$version-Portable"
+            }
+        }
+    }
+}
