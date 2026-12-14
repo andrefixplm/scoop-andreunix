@@ -1,0 +1,35 @@
+{
+    "architecture": {
+        "64bit": {
+            "hash": "ff4e12a553840bb8fb920c5322019506f20783ec81082b0802b57e8b5a389698",
+            "url": "https://blog.andreunix.tech/downloads/MDConv-2.0.0.exe"
+        }
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://blog.andreunix.tech/downloads/MDConv-$version.exe"
+            }
+        }
+    },
+    "bin": [
+        [
+            "MDConv-2.0.0.exe",
+            "mdconv"
+        ]
+    ],
+    "description": "Free local Markdown converter for Windows: Markdown to PDF, DOCX and HTML, no cloud (interface in Brazilian Portuguese)",
+    "homepage": "https://blog.andreunix.tech/projects/mdconv/",
+    "license": "Unknown",
+    "shortcuts": [
+        [
+            "MDConv-2.0.0.exe",
+            "MDConv"
+        ]
+    ],
+    "version": "2.0.0",
+    "checkver": {
+        "regex": "MDConv v([\\d.]+)",
+        "url": "https://blog.andreunix.tech/projects/mdconv/"
+    }
+}
