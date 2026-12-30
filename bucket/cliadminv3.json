@@ -1,12 +1,12 @@
 {
-    "version": "3.0.0",
+    "version": "3.2.2",
     "description": "Windows administration toolkit: desktop panel, terminal UI and MCP server with human approval",
     "homepage": "https://blog.andreunix.tech/projects/cli-admin-v3/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://blog.andreunix.tech/downloads/CLIAdminV3.zip",
-            "hash": "3060d79b8131833cb31352bcd503455405d6b2b48f57b2d719e0415b0e183b23"
+            "url": "https://blog.andreunix.tech/downloads/CLIAdminV3-3.2.2.zip",
+            "hash": "b1ff8f7798d86b5eafc155fb14af2c2828e4fe8be27a5f69a19856e252679eb1"
         }
     },
     "extract_dir": "CLIAdminV3",
